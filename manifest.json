@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "Image Pack",
+  "author": "Hibrielle",
+  "description": "Convert images to PNG / JPEG / HEIC / TIFF from the right-click menu (uses macOS sips). Shows only on image files. Demonstrates a submenu (variants) + UTI filtering.",
+  "icon": "photo.on.rectangle",
+  "actions": [
+    {
+      "id": "convert-image",
+      "title": "Convert Image",
+      "icon": "photo.on.rectangle",
+      "script": "actions/convert-image.zsh",
+      "targets": "files",
+      "utis": ["public.image"],
+      "placement": "submenu",
+      "variants": { "fixed": ["png", "jpeg", "heic", "tiff"] },
+      "timeoutSeconds": 120
+    }
+  ]
+}
